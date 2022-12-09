@@ -10,4 +10,4 @@ Abusing Reddit API to host the C2 traffic, since most of the blue-team members u
 
 ## Getting Started
 
-Please see the [Quickstart guide](https://github.com/kleiton0x00/RedditC2/wiki/Quickstart) for info on how to get going!
+Please see the [Quickstart guide](https://github.com/kleiton0x00/RedditC2/wiki/Setup) for info on how to get going!
